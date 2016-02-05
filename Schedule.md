@@ -1,0 +1,57 @@
+# MKI Code Coffee Schedule
+
+## Upcoming Code Coffee 
+
+**April 12, 2016**
+
+mpld3: Making interactive plots for ipython notebooks and web browsers  
+*Champ*
+
+TBA
+
+**March 4, 2016**
+
+Making pretty plots in Matplotlib  
+*Zach*
+
+Seaborn (a style library for matplotlib)  
+*Alex*
+
+**March 18, 2016**
+
+*Special Guest Speaker*: Introduction to Julia  
+*Andreas*
+
+**April 1, 2016**
+
+TBD
+
+**April 15, 2016**
+
+TBD
+
+## Past events
+
+**February 5, 2016**
+
+Top Astronomy Hacks  
+*Lia*
+
+Intro to ShareLaTeX and Authorea  
+*Moritz*
+
+**January 14, 2016**
+
+Astronomers Hack IAP  
+https://github.com/eblur/CSC_ML
+
+**December 4, 2015**
+
+Good coding practices  
+*Moritz*
+
+**November 13, 2015**
+
+An intro to python with iPython Notebooks  
+*Lia*  
+https://github.com/eblur/mki-code/blob/master/demo.ipynb
