@@ -6,6 +6,10 @@ Put links to general hack sources here!
 - [Stack Exchange](http://stackexchange.com/) - *for troubleshooting pretty much everything*
 - [Astrobetter Wiki](http://astrobetter.com/ wiki/Wiki+Home) - *setting up libraries, tutorials, project management, and useful articles*
 
+### Plotting
+
+- [WebPlotDigitizer](http://arohatgi.info/WebPlotDigitizer/) - *Get data points from a figure*
+
 ### Shortcuts
 
 - [Wolfram Alpha](https://www.wolframalpha.com/) - *for anything from converting units to calculating the difference in cost of living between two cities*
