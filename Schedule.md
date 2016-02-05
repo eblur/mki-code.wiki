@@ -19,8 +19,8 @@ Seaborn (a style library for matplotlib)
 
 **March 18, 2016**
 
-*Special Guest Speaker*: Introduction to Julia  
-*Andreas*
+*Special Guest Speaker*: **Andreas Noack**  
+Introduction to Julia
 
 **April 1, 2016**
 
