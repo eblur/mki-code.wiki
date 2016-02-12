@@ -7,7 +7,7 @@
 mpld3: Making interactive plots for ipython notebooks and web browsers  
 *Champ*
 
-Cool tool: Astronometry.net  
+Cool tool: Astrometry.net  
 *Josh Tan* (visitor)
 
 **March 4, 2016**
