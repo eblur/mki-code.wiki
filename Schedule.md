@@ -7,7 +7,8 @@
 mpld3: Making interactive plots for ipython notebooks and web browsers  
 *Champ*
 
-TBA
+Cool tool: Astronometry.net  
+*Josh Tan* (visitor)
 
 **March 4, 2016**
 
@@ -27,7 +28,11 @@ Introduction to Julia
 Introduction to Cython  
 *Keaton*
 
+TBD
+
 **April 15, 2016**
+
+TBD
 
 TBD
 
