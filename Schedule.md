@@ -33,9 +33,9 @@ TBD
 **April 12, 2016**
 
 mpld3: Making interactive plots for ipython notebooks and web browsers  
-*Champ*
-https://github.com/leogulus/Datavisualization/tree/master/mki_code
-http://mpld3.github.io/
+*Champ*  
+https://github.com/eblur/mki-code/blob/master/mki_code_mpld3.ipynb  
+[Official mpld3 website](http://mpld3.github.io/)
 
 Cool tool: [Astrometry.net](http://nova.astrometry.net)  
 *Josh Tan* (visitor)
