@@ -2,12 +2,13 @@
 
 ### [[Schedule]]
 
-**Coming up next:** April 12, 2016  
-An intro to mpld3  
-http://mpld3.github.io/
+**Coming up next:** March 4, 2016
 
-Talk by Champ:  
-https://github.com/leogulus/Datavisualization/tree/master/mki_code
+Making pretty plots in Matplotlib  
+*Zach*
+
+Seaborn (a style library for matplotlib)  
+*Alex*
 
 ## General Resources
 
