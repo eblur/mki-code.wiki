@@ -24,7 +24,8 @@ Introduction to Julia
 
 **April 1, 2016**
 
-TBD
+Introduction to Cython  
+*Keaton*
 
 **April 15, 2016**
 
