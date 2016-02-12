@@ -2,14 +2,6 @@
 
 ## Upcoming Code Coffee 
 
-**April 12, 2016**
-
-mpld3: Making interactive plots for ipython notebooks and web browsers  
-*Champ*
-
-Cool tool: Astrometry.net  
-*Josh Tan* (visitor)
-
 **March 4, 2016**
 
 Making pretty plots in Matplotlib  
@@ -37,6 +29,14 @@ TBD
 TBD
 
 ## Past events
+
+**April 12, 2016**
+
+mpld3: Making interactive plots for ipython notebooks and web browsers  
+*Champ*
+
+Cool tool: Astrometry.net  
+*Josh Tan* (visitor)
 
 **February 5, 2016**
 
