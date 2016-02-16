@@ -24,7 +24,7 @@ TBD
 
 **April 15, 2016**
 
-*Special Guest Speaker*: **Jill Naiman**
+*Special Guest Speaker*: **Jill Naiman**  
 AstroBlend: An Astrophysical Visualization Package for Blender  
 http://arxiv.org/abs/1602.03178  
 
