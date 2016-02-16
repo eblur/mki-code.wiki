@@ -24,9 +24,12 @@ TBD
 
 **April 15, 2016**
 
-TBD
+AstroBlend: An Astrophysical Visualization Package for Blender  
+http://arxiv.org/abs/1602.03178  
+*Jill Naiman*
 
-TBD
+Cool Tool: R!!  
+*Jack*
 
 ## Past events
 
