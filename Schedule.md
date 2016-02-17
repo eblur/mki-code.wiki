@@ -20,7 +20,8 @@ Introduction to Julia
 Introduction to Cython  
 *Keaton*
 
-TBD
+*Special Guest Speaker*: **Alberto Pepe**  
+Open Science, data-driven scholarship and the future of academic publishing
 
 **April 15, 2016**
 
