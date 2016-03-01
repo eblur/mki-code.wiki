@@ -4,9 +4,6 @@
 
 **March 4, 2016**
 
-Making pretty plots in Matplotlib  
-*Zach*
-
 Seaborn (a style library for matplotlib)  
 *Alex*
 
@@ -17,11 +14,11 @@ Introduction to Julia
 
 **April 1, 2016**
 
-Introduction to Cython  
-*Keaton*
-
 *Special Guest Speaker*: **Alberto Pepe**  
 Open Science, data-driven scholarship and the future of academic publishing
+
+Introduction to Cython  
+*Keaton*
 
 **April 15, 2016**
 
