@@ -4,9 +4,6 @@
 
 **Coming up next:** March 4, 2016
 
-Making pretty plots in Matplotlib  
-*Zach*
-
 Seaborn (a style library for matplotlib)  
 *Alex*
 
