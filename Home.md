@@ -2,10 +2,10 @@
 
 ### [[Schedule]]
 
-**Coming up next:** March 4, 2016
+**Coming up next:** March 18, 2016
 
-Seaborn (a style library for matplotlib)  
-*Alex*
+*Special Guest Speaker*: **Andreas Noack**  
+Introduction to Julia
 
 ## General Resources
 
