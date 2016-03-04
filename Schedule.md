@@ -2,11 +2,6 @@
 
 ## Upcoming Code Coffee 
 
-**March 4, 2016**
-
-Seaborn (a style library for matplotlib)  
-*Alex*
-
 **March 18, 2016**
 
 *Special Guest Speaker*: **Andreas Noack**  
@@ -32,6 +27,10 @@ Cool Tool: R!!
 ## Past events
 
 **April 12, 2016**
+
+Seaborn (a style library for matplotlib)  
+*Alex*  
+https://stanford.edu/~mwaskom/software/seaborn/
 
 mpld3: Making interactive plots for ipython notebooks and web browsers  
 *Champ*  
