@@ -5,7 +5,8 @@
 **March 18, 2016**
 
 *Special Guest Speaker*: **Andreas Noack**  
-Introduction to Julia
+Introduction to Julia  
+http://julialang.org/
 
 ## Distant Future
 
@@ -74,5 +75,4 @@ https://github.com/eblur/mki-code/blob/master/demo.ipynb
 
 [[Astronomy Hacks]]  
 *A list of places to look for hacks and general code resources*
-
 
