@@ -30,11 +30,15 @@ Cool Tool: R!!
 
 Seaborn (a style library for matplotlib)  
 *Alex*  
-https://stanford.edu/~mwaskom/software/seaborn/
+https://stanford.edu/~mwaskom/software/seaborn/  
+*Tutorials:*  
+[Introduction to Seaborn](https://github.com/eblur/mki-code/blob/master/Seaborn%20Aesthetics.ipynb)  
+[Example: Exploring databases with Seaborn](https://github.com/eblur/mki-code/blob/master/Seaborn%20and%20Pandas.ipynb)  
+[Matplotlib styles](https://github.com/eblur/mki-code/blob/master/Matplotlib%20styles.ipynb)
 
 mpld3: Making interactive plots for ipython notebooks and web browsers  
 *Champ*  
-https://github.com/eblur/mki-code/blob/master/mki_code_mpld3.ipynb  
+[MPLD3 tutorial](https://github.com/eblur/mki-code/blob/master/mki_code_mpld3.ipynb)  
 [Official mpld3 website](http://mpld3.github.io/)
 
 Cool tool: [Astrometry.net](http://nova.astrometry.net)  
