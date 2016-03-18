@@ -18,6 +18,9 @@ Available julia packages: https://github.com/JuliaLang/METADATA.jl
 For plotting: Check out PyPlot.jl package
 For implementing Python from Julia: Use PyCall.jl
 
+**Tutorials videos from Julia Con 2015:**  
+https://www.youtube.com/playlist?list=PLP8iPy9hna6Sdx4soiGrSefrmOPdUWixM
+
 ## Distant Future
 
 **April 1, 2016**
