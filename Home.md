@@ -8,6 +8,13 @@
 Introduction to Julia  
 http://julialang.org/
 
+http://dmbates.blogspot.com/2012/05/simple-gibbs-example-in-julia.html
+
+Available julia packages: https://github.com/JuliaLang/METADATA.jl  
+**To install**:
+
+    julia> Pkg.add("Package name")
+
 ## Distant Future
 
 **April 1, 2016**
