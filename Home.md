@@ -5,10 +5,8 @@
 **March 18, 2016**
 
 *Special Guest Speaker*: **Andreas Noack**  
-Introduction to Julia  
-http://julialang.org/
-
-http://dmbates.blogspot.com/2012/05/simple-gibbs-example-in-julia.html
+Introduction to [Julia](http://julialang.org/)  
+https://github.com/eblur/mki-code/tree/master/Julia
 
 Available julia packages: https://github.com/JuliaLang/METADATA.jl  
 **To install**:
