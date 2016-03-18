@@ -40,6 +40,9 @@ For implementing Python from Julia: Use PyCall.jl
 **Tutorials videos from Julia Con 2015:**  
 https://www.youtube.com/playlist?list=PLP8iPy9hna6Sdx4soiGrSefrmOPdUWixM
 
+**The Julia Astro community**  
+http://juliaastro.github.io/
+
 ### March 4, 2016
 
 **Seaborn** (a style library for matplotlib)  
