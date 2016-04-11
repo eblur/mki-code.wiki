@@ -2,16 +2,6 @@
 
 ## Coming up next
 
-### April 1, 2016
-
-*Special Guest Speaker*: **Alberto Pepe**  
-Open Science, data-driven scholarship and the future of academic publishing
-
-Introduction to Cython  
-*Keaton*
-
-## Distant Future
-
 ### April 15, 2016
 
 *Special Guest Speaker*: **Jill Naiman**  
@@ -21,7 +11,18 @@ http://arxiv.org/abs/1602.03178
 Cool Tool: R!!  
 *Jack*
 
+## Distant Future
+
 ## Past Code Coffee presentations
+
+### April 1, 2016
+
+*Special Guest Speaker*: **Alberto Pepe**  
+Open Science, data-driven scholarship and the future of academic publishing
+
+Introduction to Cython  
+*Keaton*
+
 
 ### March 18, 2016
 
