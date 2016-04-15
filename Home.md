@@ -20,8 +20,9 @@ Cool Tool: R!!
 *Special Guest Speaker*: **Alberto Pepe**  
 Open Science, data-driven scholarship and the future of academic publishing
 
-Introduction to Cython  
-*Keaton*
+**Cython**  
+*Keaton*  
+[Introduction to Cython](https://github.com/eblur/mki-code/blob/master/cython_intro.ipynb)
 
 
 ### March 18, 2016
@@ -92,4 +93,3 @@ https://github.com/eblur/mki-code/blob/master/demo.ipynb
 
 [[Astronomy Hacks]]  
 *A list of places to look for hacks and general code resources*
-
