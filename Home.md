@@ -2,6 +2,17 @@
 
 ## Coming up next
 
+### May 6, 2016
+
+Possible topics:
++ Summary from PyAstro16
++ Test Driven Development
++ Code presentations with RISE
+
+## Distant Future
+
+## Past Code Coffee presentations
+
 ### April 15, 2016
 
 *Special Guest Speaker*: **Jill Naiman**  
@@ -10,11 +21,8 @@ http://arxiv.org/abs/1602.03178
 
 Cool Tool: R!!  
 *Jack*  
-http://blog.revolutionanalytics.com/2014/03/an-r-meta-book.html
-
-## Distant Future
-
-## Past Code Coffee presentations
+http://blog.revolutionanalytics.com/2014/03/an-r-meta-book.html  
+https://github.com/eblur/mki-code/tree/master/Rintro
 
 ### April 1, 2016
 
