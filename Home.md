@@ -9,7 +9,8 @@ AstroBlend: An Astrophysical Visualization Package for Blender
 http://arxiv.org/abs/1602.03178  
 
 Cool Tool: R!!  
-*Jack*
+*Jack*  
+http://blog.revolutionanalytics.com/2014/03/an-r-meta-book.html
 
 ## Distant Future
 
