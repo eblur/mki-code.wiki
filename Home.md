@@ -11,6 +11,7 @@ Possible topics:
 
 ## Distant Future
 
++ ISIS and S-Lang (Victoria or Lia)
 + invite Tom Robitaille (astropy coordination committee, Glue) next time he is in town - he'll let Moritz know when he comes to the US next time.
 + invite someone from the CfA Sherpa team (e.g. Omar or Doug) to talk about Sherpa as a general fitting library beyond X-rays
 + GNU autotools (e.g. Moritz)
@@ -19,6 +20,7 @@ Possible topics:
 + Machine-learning (no idea for a speaker yet) - probably better to pick one sub-topic and have enough time to show some code than asking for a general overview
 + Ask the admins: Q&A with our IT admins (Paul, Isaac, ...)
 + The MKI website (who set that up?) and where it does / does not work - lessons learned for future websites of this scale.
++ Python module of the months: There are enough modules to pick one per months and go through them if we find a speaker interested in this (e.g. astropy.coordinates, scipy.optimize, numpy.linalg, astropy.table, photutils, wcsaxis, ...). We want to be more general than just python, but python is used by a lot of us, so I (Moritz) think it's OK to have more python talks, then, let's say, S or [Ook!](https://esolangs.org/wiki/Ook!) talks.
 
 
 
