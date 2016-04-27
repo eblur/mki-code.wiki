@@ -11,6 +11,18 @@ Possible topics:
 
 ## Distant Future
 
++ invite Tom Robitaille (astropy coordination committee, Glue) next time he is in town - he'll let Moritz know when he comes to the US next time.
++ invite someone from the CfA Sherpa team (e.g. Omar or Doug) to talk about Sherpa as a general fitting library beyond X-rays
++ GNU autotools (e.g. Moritz)
++ Javascript, jquery, AJAX, and responsive websites (Moritz: I could do that because I'm learning this stuff right now for the TGCat website, but I would strongly prefer to hear what somebody with more experience has to say if we find someone.)
++ cool tool: 5 min intro to [Plotly](https://plot.ly) (anybody, it's easy to show one or two of their examples)
++ Machine-learning (no idea for a speaker yet) - probably better to pick one sub-topic and have enough time to show some code than asking for a general overview
++ Ask the admins: Q&A with our IT admins (Paul, Isaac, ...)
++ The MKI website (who set that up?) and where it does / does not work - lessons learned for future websites of this scale.
+
+
+
+
 ## Past Code Coffee presentations
 
 ### April 15, 2016
