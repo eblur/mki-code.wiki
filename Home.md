@@ -9,6 +9,11 @@ Possible topics:
 + Test Driven Development
 + Code presentations with RISE
 
+## May 27, 2016
+
+## June 10, 2016
++ Champ: Astro Art
+
 ## Distant Future
 
 + ISIS and S-Lang (Victoria or Lia)
