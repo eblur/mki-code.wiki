@@ -3,11 +3,13 @@
 ## Coming up next
 
 ### May 6, 2016
++ Keaton: creating jupyter notebook presentations with RISE
++ Brendan: creating and accessing a jupyter notebook server on a server
++ Brendan: ADS data scraping and astronomy fellowships
 
 Possible topics:
 + Summary from PyAstro16
 + Test Driven Development
-+ Code presentations with RISE
 
 ## May 27, 2016
 
