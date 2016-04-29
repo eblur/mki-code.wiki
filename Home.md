@@ -10,6 +10,7 @@
 Possible topics:
 + Summary from PyAstro16
 + Test Driven Development
++ Setting up a new python package
 
 ## May 27, 2016
 
