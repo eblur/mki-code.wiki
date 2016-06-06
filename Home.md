@@ -2,20 +2,13 @@
 
 ## Coming up next
 
-### May 6, 2016
-+ Keaton: creating jupyter notebook presentations with RISE
-+ Brendan: creating and accessing a jupyter notebook server on a server
-+ Brendan: ADS data scraping and astronomy fellowships
+### June 10, 2016
++ Champ: Astro Art
 
 Possible topics:
 + Summary from PyAstro16
 + Test Driven Development
 + Setting up a new python package
-
-## May 27, 2016
-
-## June 10, 2016
-+ Champ: Astro Art
 
 ## Distant Future
 
@@ -34,6 +27,11 @@ Possible topics:
 
 
 ## Past Code Coffee presentations
+
+### May 6, 2016
++ Keaton: creating jupyter notebook presentations with RISE
++ Brendan: creating and accessing a jupyter notebook server on a server
++ Brendan: ADS data scraping and astronomy fellowships
 
 ### April 15, 2016
 
